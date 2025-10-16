@@ -17,4 +17,6 @@ hallways.
 Text on signs should be in high contrast against the background, and the camera
 should face the text within approximately 20 degrees for accurate recognition.
 The detection model will handle both static and dynamic obstacles.
-![Sample Input Image](https://amylpeterson.com/wp-content/uploads/2022/07/IMG_4010-1-Ped-Xing-arrow-pointing-wrong-way.jpeg)
+![Figure 1: Example Input Scene – Street signs and pedestrian crossing area captured by the smartphone camera for real-time detection and text reading.](https://amylpeterson.com/wp-content/uploads/2022/07/IMG_4010-1-Ped-Xing-arrow-pointing-wrong-way.jpeg)
+Figure 1: Example Input Scene – Street signs and pedestrian crossing area captured by the smartphone camera for real-time detection and text reading.
+

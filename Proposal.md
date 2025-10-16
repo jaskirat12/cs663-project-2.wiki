@@ -9,7 +9,7 @@ Detected text is presented visually on the screen and audibly through
 text-to-speech feedback, allowing users to navigate their environment safely and
 independently.
 
-1.1 Input
+1.1 **Input**
 Input to the system will be live camera video frames captured through the
 smartphone.
 The application is optimized for well-lit environments such as sidewalks and
